@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv_ortools/
+sb3-env/
+
+# Generated figures
+*.png
+*.svg
+*.gif
+
+# macOS
+.DS_Store
